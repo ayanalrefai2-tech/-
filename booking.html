@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Loving Home - الصفحة الرئيسية</title>
+<link rel="stylesheet" href="css/style.css">
+
+<script>
+function confirmBooking(){
+    alert("تم تأكيد طلبك ✅");
+}
+
+function closeForm(){
+    document.getElementById("bookingForm").reset();
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<a href="index.html">
+    <img src="الصور/loving homes22.png" alt="Logo">
+</a>
+<h1>Loving Home</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف والمرافق الداخلية</a>
+<a href="grooming.html">صالون الحلاقة والمنتجع</a>
+<a href="vet.html">خدمات البيطرية</a>
+<a href="outdoor.html">المراعي والأنشطة الخارجية</a>
+<a href="packages.html">الحزم المقدمة</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">الاتصال والمساعدة</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="container">
+<h2>نموذج الحجز</h2>
+
+<form id="bookingForm">
+<input type="text" name="name" placeholder="الاسم" required>
+<input type="tel" name="phone" placeholder="رقم الهاتف" required>
+
+<select name="roomType" required>
+<option value="">نوع الغرفة</option>
+<option value="standard">غرفة قياسية</option>
+<option value="luxury">غرفة فاخرة</option>
+<option value="vip">غرفة VIP</option>
+</select>
+
+<select name="grooming">
+<option value="">خدمة الحلاقة</option>
+<option value="bath">استحمام وتنظيف شامل</option>
+<option value="haircut">قص وتصفيف الشعر</option>
+<option value="nails">قص الأظافر</option>
+<option value="fur">تنظيف الفرو والعناية بالبشرة</option>
+</select>
+
+<select name="vet">
+<option value="">الخدمات البيطرية</option>
+<option value="checkup">الفحص الطبي الدوري</option>
+<option value="vaccination">التطعيمات الوقائية</option>
+<option value="emergency">الرعاية الصحية الطارئة</option>
+</select>
+
+<select name="activities">
+<option value="">الأنشطة</option>
+<option value="play">اللعب في الحديقة</option>
+<option value="training">تدريب</option>
+<option value="swimming">سباحة</option>
+</select>
+
+<div class="buttons">
+<button type="button" onclick="confirmBooking()">تأكيد الحجز</button>
+<button type="button" onclick="closeForm()">إغلاق</button>
+</div>
+</form>
+</div>
+
+<footer>
+<div class="social-icons">
+<a href="https://www.instagram.com" target="_blank"> إنستغرام</a>
+<a href="https://www.facebook.com" target="_blank"> فيسبوك</a>
+<a href="https://wa.me/966500000000" target="_blank"> واتساب</a>
+<a href="https://www.snapchat.com/add/username" target="_blank"> سناب شات</a>
+<a href="https://web.telegram.org/k/" target="_blank"> تلجرام</a>
+<a href="https://www.tiktok.com/ar/" target="_blank"> تيك توك</a>
+</div>
+<p>© جميع الحقوق محفوظة 2025</p>
+</footer>
+
+</body>
+</html>

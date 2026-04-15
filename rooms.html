@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الغرف والمرافق الداخلية</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.delivery-service {
+    position: fixed;
+    right: 0;
+    bottom: 50px;
+    width: 260px;
+    background: #222;
+    color: white;
+    padding: 15px;
+    border-radius: 10px 0 0 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<a href="index.html">
+    <img src="الصور/loving homes22.png" alt="Logo">
+</a>
+<h1>Loving Home</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف والمرافق الداخلية</a>
+<a href="grooming.html">صالون الحلاقة والمنتجع</a>
+<a href="vet.html">خدمات البيطرية</a>
+<a href="outdoor.html">المراعي والأنشطة الخارجية</a>
+<a href="packages.html">الحزم المقدمة</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">الاتصال والمساعدة</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="text-buttons">
+<button onclick="setTextSize(10)">10</button>
+<button onclick="setTextSize(20)">20</button>
+<button onclick="setTextSize(50)">50</button>
+<button onclick="setTextSize(80)">80</button>
+</div>
+
+<div class="container">
+
+<h2>اهلا وسهلا بكم في الغرف والمرافق الداخلية</h2>
+
+<div class="text-box" id="text">
+<h3>الغرف الكلاسيكية</h3>
+<p>
+ الغرف الكلاسيكية مصممة لتوفير الراحة الأساسية للكلاب مع مساحة مناسبة للحركة والنوم. تحتوي الغرفة على سرير مريح ووعاء للطعام والماء، مع أرضية آمنة وسهلة التنظيف. تعتبر هذه الغرف مناسبة للكلاب التي تحتاج إقامة قصيرة أو للحفاظ على روتين يومي بسيط، وتتميز بأسعار معقولة مقارنة بالغرف الأخرى.
+</p>
+</div>
+
+<div class="text-box" id="text2">
+<h3>الغرف العادية</h3>
+<p>
+ الغرف العادية توفر مساحة أكبر من الكلاسيكية، مما يسمح للكلاب بالاسترخاء واللعب داخل الغرفة. تحتوي على سرير فخم، ألعاب صغيرة للترفيه، وبطانية دافئة لتوفير الراحة الإضافية. هذه الغرف مثالية للإقامات المتوسطة، حيث تجمع بين الراحة والمساحة الكافية للكلاب للاستمتاع بإقامتهم، وتتميز بأسعار متوسطة تتناسب مع مستوى الخدمات المقدمة.
+</p>
+</div>
+
+<div class="text-box" id="text3">
+<h3>الغرف VIP</h3>
+<p>
+ الغرف VIP هي غرف فاخرة تقدم أعلى مستوى من الرفاهية والخصوصية للكلاب. تشمل سرير ملكي، ألعاب تفاعلية، خدمة تنظيف يومية، ونظام تكييف، بالإضافة إلى إطلالة على مناطق اللعب الخارجية. كما يمكن تقديم وجبات خاصة حسب النظام الغذائي للكلب، وجلسات ترفيه فردية وخدمات العناية الشخصية. هذه الغرف مخصصة لأصحاب الراغبين بتوفير تجربة إقامة فاخرة ومميزة لكلابهم، مع أسعار مرتفعة نظير مستوى الرفاهية والخدمات الفاخرة.
+</p>
+</div>
+
+<div style="margin: 20px 0;">
+    <a href="booking.html">
+        <button style="padding: 12px 25px; font-size:16px; background:#222; color:white; border:none; border-radius:6px; cursor:pointer;">
+            الحجز
+        </button>
+    </a>
+</div>
+
+<div class="images-container">
+<img src="الصور/qq.jpg" alt="Logo">
+</div>
+
+</div>
+
+<footer>
+<div class="social">
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a>
+<a href="https://www.snapchat.com/add/username" target="_blank">سناب شات</a>
+<a href="https://web.telegram.org/k/" target="_blank">تلجرام</a>
+<a href="https://www.tiktok.com/ar/" target="_blank">تيك توك</a>
+</div>
+<p>© جميع الحقوق محفوظة 2025</p>
+</footer>
+
+<!-- خدمة التوصيل على الجنب -->
+<div class="delivery-service">
+خدمة التوصيل 🚗🐾<br>
+نوفر استلام وتسليم الكلاب من المنزل أو العمل بكل راحة وأمان،<br>
+الخدمة متوفرة 24 ساعة يوميًا.
+</div>
+
+<script>
+function setTextSize(size){
+    document.getElementById("text").style.fontSize = size + "px";
+    document.getElementById("text2").style.fontSize = size + "px";
+    document.getElementById("text3").style.fontSize = size + "px";
+}
+</script>
+
+</body>
+</html>

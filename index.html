@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Loving Home - الصفحة الرئيسية</title>
+<style>
+/* إعدادات عامة */
+body {
+    margin: 0;
+    font-family: "Tahoma", Arial, sans-serif;
+    background: #fefdfd;
+    direction: rtl;
+}
+
+/* الهيدر */
+header {
+    background:  #040404;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    gap: 15px;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* الشريط العلوي - Nav */
+nav {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+
+    position: fixed;
+    top: 90px;
+    width: 100%;
+    z-index: 999;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 5px 0;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* تعويض المسافة عشان ما يغطي المحتوى */
+main {
+    padding: 140px 20px 20px;
+}
+
+/* أزرار التحكم */
+.controls {
+    position: fixed;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.controls button {
+    margin: 5px 0;
+    padding: 10px;
+    border: none;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    width: 55px;
+}
+
+.controls button:hover {
+    background: #ff9800;
+}
+
+/* صندوق الفيديو */
+.video-box {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.video-box video {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.video-box-content {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    width: 100%;
+    padding: 15px;
+}
+
+/* صناديق النص */
+.text-box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    line-height: 1.8;
+}
+
+/* الفوتر */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.social-icons {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    color: white;
+    margin: 0 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff9800;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="index.html">
+    <img src="الصور/loving homes22.png" alt="Logo">
+</a>
+<h1>Loving Home</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف والمرافق الداخلية</a>
+<a href="grooming.html">صالون الحلاقة والمنتجع</a>
+<a href="vet.html">خدمات البيطرية</a>
+<a href="outdoor.html">المراعي والأنشطة الخارجية</a>
+<a href="packages.html">الحزم المقدمة</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">الاتصال والمساعدة</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="controls">
+<button onclick="resizeText(10)">10%</button>
+<button onclick="resizeText(20)">20%</button>
+<button onclick="resizeText(50)">50%</button>
+<button onclick="resizeText(80)">80%</button>
+<button onclick="readText()">🔊</button>
+<button onclick="stopText()">⏹️</button>
+</div>
+
+<main>
+
+<div class="video-box">
+  <video id="promoVideo" autoplay muted loop playsinline>
+    <source src="فيديو/aaa.mp4" type="video/mp4">
+    متصفحك لا يدعم عرض الفيديو.
+  </video>
+  <div class="video-box-content">
+    <h2>🎬 فيديو ترويجي لفندق Loving Home</h2>
+    <p>اكتشف رفاهية رعاية كلابك في بيئة آمنة ومريحة، تعرف على الغرف والخدمات المميزة التي نقدمها لجعل تجربة حيوانك الأليف لا تُنسى!</p>
+  </div>
+</div>
+
+<div class="text-box" id="content">
+<h2>مرحباً بكم في Loving Home</h2>
+<p>
+في Loving Home موقع Loving Homes Dog Hotel هو موقع يعرض خدمات فندق مخصص لرعاية الكلاب.
+يوضح الموقع الأماكن الموجودة في الفندق مثل الغرف، وصالون الحلاقة، والخدمات البيطرية،
+ومناطق اللعب الخارجية. كما يسمح للزوار بالتعرف على الحزم والخدمات التي يقدمها الفندق
+للكلاب، والتواصل مع إدارة الفندق للحصول على معلومات أو حجز خدمة.
+</p>
+</div>
+
+<div class="text-box">
+فندق Loving Home هو مكان مخصص لرعاية الكلاب في بيئة آمنة ومريحة أثناء غياب أصحابها، سواء لفترات قصيرة أو طويلة.
+</div>
+
+</main>
+
+<footer>
+<div class="social-icons">
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+<a href="https://wa.me/" target="_blank">واتساب</a>
+<a href="https://www.snapchat.com" target="_blank">سناب شات</a>
+<a href="https://t.me/" target="_blank">تلجرام</a>
+<a href="https://www.tiktok.com" target="_blank">تيك توك</a>
+</div>
+<p>© جميع الحقوق محفوظة 2025</p>
+</footer>
+
+<script>
+window.onload = function() {
+    alert("أهلاً وسهلاً بك في موقع Loving Home 🐾");
+};
+
+function resizeText(size) {
+    document.getElementById("content").style.fontSize = size + "%";
+}
+
+function readText() {
+    const text = document.getElementById("content").innerText;
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.lang = "ar-SA";
+    window.speechSynthesis.speak(speech);
+}
+
+function stopText() {
+    window.speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>

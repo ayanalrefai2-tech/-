@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الحزم المقدمة</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<a href="index.html">
+    <img src="الصور/loving homes22.png" alt="Logo">
+</a>
+<h1>Loving Home</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف والمرافق الداخلية</a>
+<a href="grooming.html">صالون الحلاقة والمنتجع</a>
+<a href="vet.html">خدمات البيطرية</a>
+<a href="outdoor.html">المراعي والأنشطة الخارجية</a>
+<a href="packages.html">الحزم المقدمة</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">الاتصال والمساعدة</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="text-buttons">
+<button onclick="setTextSize(10)">10</button>
+<button onclick="setTextSize(20)">20</button>
+<button onclick="setTextSize(50)">50</button>
+<button onclick="setTextSize(80)">80</button>
+
+<!-- زر قراءة النص -->
+<button onclick="readText()">🔊 قراءة</button>
+<button onclick="stopText()">⏹ إيقاف</button>
+</div>
+
+<div class="container">
+<h2>اهلا وسهلا بكم في الحزم المقدمة</h2>
+
+<div class="text-box" id="text">
+<p>
+الحزمة المميزة:
+توفر للكلب نشاط كامل ومتنوع يوميًا: 4 مرات مشي، 4 أنشطة مختلفة، مساحة عشبية خاصة للعب، تحديثات صور يومية لصاحب الكلب، ومكافآت حسب الاتفاق، مع خدمة سحب وتسليم الحيوانات.</p>
+</div>
+<div class="text-box" id="text">
+<p>
+الحزمة الكلاسيكية:
+توفر روتين يومي متوازن: مشي 3 مرات، 3 أنشطة، لعب داخلي في حضيرة خاصة، منطقة للاسترخاء، وجلسات لتنظيم سلوك الكلب والعناية به.
+</div>
+<div class="text-box" id="text">
+<p>
+الحزمة الأنيقة اليومية:
+تركز على الترفيه والحركة الخارجية: مشي مرتين يوميًا، منطقة لعب خارجية، مسار للرشاقة، وأنشطة مثل الحفر والتنوع في اللعب لتجربة ممتعة ومتنوعة.</div>
+
+
+
+
+<div class="videos-container">
+<video controls>
+<source src="فيديو/zzz.mp4" type="video/mp4">
+</video>
+</div>
+
+</div>
+
+<footer>
+
+<div class="social-icons">
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a>
+<a href="https://www.snapchat.com/add/username" target="_blank">سناب شات</a>
+<a href="https://web.telegram.org/k/" target="_blank">تلجرام</a>
+<a href="https://www.tiktok.com/ar/" target="_blank">تيك توك</a>
+</div>
+
+<p>© جميع الحقوق محفوظة 2025</p>
+
+</footer>
+
+<script>
+function setTextSize(size){
+    document.getElementById("text").style.fontSize = size + "px";
+}
+
+// قراءة النص
+function readText(){
+    let text = document.getElementById("text").innerText;
+    let speech = new SpeechSynthesisUtterance(text);
+    speech.lang = "ar-SA";
+    window.speechSynthesis.speak(speech);
+}
+
+// إيقاف القراءة
+function stopText(){
+    window.speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الاتصال والمساعدة</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<a href="index.html">
+    <img src="الصور/loving homes22.png" alt="Logo">
+</a>
+<h1>Loving Home</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف والمرافق الداخلية</a>
+<a href="grooming.html">صالون الحلاقة والمنتجع</a>
+<a href="vet.html">خدمات البيطرية</a>
+<a href="outdoor.html">المراعي والأنشطة الخارجية</a>
+<a href="packages.html">الحزم المقدمة</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">الاتصال والمساعدة</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="text-buttons">
+<button onclick="setTextSize(10)">10</button>
+<button onclick="setTextSize(20)">20</button>
+<button onclick="setTextSize(50)">50</button>
+<button onclick="setTextSize(80)">80</button>
+</div>
+
+<div class="container">
+
+<h2>الاتصال والمساعدة</h2>
+
+<div class="form-box" id="text">
+
+<form id="myForm">
+
+<input type="text" id="name" placeholder="الاسم الرباعي">
+<input type="text" id="phone" placeholder="رقم الهاتف (10 أرقام)">
+<input type="email" id="email" placeholder="البريد الإلكتروني">
+<input type="text" id="city" placeholder="مكان السكن">
+
+<select id="dogtype">
+<option value="">نوع الكلب</option>
+<option value="ذكر">كلب ذكر</option>
+<option value="انثى">كلبة أنثى</option>
+</select>
+
+<input type="number" id="weight" placeholder="وزن الكلب بالكيلو">
+<input type="number" id="height" placeholder="طول الكلب بالسنتيمتر">
+
+<br><br>
+
+<button type="button" onclick="checkForm()">إرسال</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="social">
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a>
+<a href="https://www.snapchat.com/add/username" target="_blank">سناب شات</a>
+<a href="https://web.telegram.org/k/" target="_blank">تلجرام</a>
+<a href="https://www.tiktok.com/ar/" target="_blank">تيك توك</a>
+</div>
+
+<p>© جميع الحقوق محفوظة 2025</p>
+
+</footer>
+
+<audio id="clap">
+<source src="https://www.soundjay.com/human/applause-8.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function setTextSize(size){
+    document.getElementById("text").style.fontSize = size + "px";
+}
+
+function checkForm(){
+    let name=document.getElementById("name").value;
+    let phone=document.getElementById("phone").value;
+    let email=document.getElementById("email").value;
+    let city=document.getElementById("city").value;
+    let dog=document.getElementById("dogtype").value;
+    let weight=document.getElementById("weight").value;
+    let height=document.getElementById("height").value;
+
+    let phoneCheck=/^[0-9]{10}$/;
+    let emailCheck=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if(name=="" || city=="" || dog=="" || weight=="" || height=="" || !phoneCheck.test(phone) || !emailCheck.test(email)){
+        alert("لم يتم اكتمال البيانات بشكل صحيح");
+    } else {
+        document.getElementById("clap").play();
+        alert("تم إرسال البيانات بنجاح");
+    }
+}
+</script>
+
+</body>
+</html>
